@@ -1,0 +1,10 @@
+.dart_tool/
+.packages
+build/
+.gradle/
+.idea/
+.vscode/
+.flutter-plugins
+.flutter-plugins-dependencies
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
